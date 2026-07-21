@@ -257,7 +257,7 @@ ${formData.firstName}`;
                     id="company"
                     value={formData.company}
                     onChange={handleInputChange}
-                    placeholder="e.g. Acme Corp"
+                    placeholder="e.g. CPPA"
                     className={`w-full px-3.5 py-2.5 bg-zinc-900 border ${
                       errors.company ? 'border-red-500 bg-red-500/5' : 'border-white/10'
                     } rounded-xl text-sm text-white focus:outline-none focus:border-blue-500 transition-all`}
