@@ -1,0 +1,6 @@
+{
+  "name": "KLYRO",
+  "description": "KLYRO — Automate. Assist. Accelerate. AI customer support chatbots built to resolve support tickets instantly and escalate to human agents with full context.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
