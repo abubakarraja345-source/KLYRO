@@ -18,8 +18,8 @@ export default function Navbar({ onOpenDemo }: NavbarProps) {
         <nav className="mx-auto max-w-7xl flex items-center justify-between px-6 py-4">
           {/* Logo */}
           <a href="#" className="flex items-center gap-2.5 group">
-            <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-blue-600 to-lime-500 flex items-center justify-center p-1.5 transition-transform group-hover:scale-105">
-              <Sparkles size={16} className="text-white" />
+            <span className="w-full h-full rounded-lg transition-transform group-hover:scale-105">
+           <img src="/favicon.svg" alt="KLYRO Logo" className="w-12 h-12 object-contain" />
             </span>
             <span className="font-extrabold font-sora text-xl tracking-wider text-white">
               KLYRO
